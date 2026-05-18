@@ -1,5 +1,13 @@
 # WebObserver
 
+Status: IN DEVELOPMENT
+
+WebObserver is a modular scraping and observation framework
+focused on monitoring web changes and automating data analysis.
+
+The project is currently under active development and some
+features may change during future updates.
+
 Realtime web observation and diagnostics tool written in Python.
 
 ## Features

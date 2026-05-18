@@ -4,6 +4,15 @@ import gteDataFromWeb
 import httpx
 import time 
 
+# ============================================
+# WebObserver
+# Status: UNDER DEVELOPMENT
+#
+# This project is currently in active development.
+# Architecture, modules, and functionality
+# may change during future updates.
+# ============================================
+
 def status_code_converter(responde): 
     status_codes = { 
     200: "OK - everything is working correctly",
